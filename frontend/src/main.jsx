@@ -2,7 +2,7 @@ import React,{useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {Activity,ArrowUpRight,CheckCircle2,ChevronRight,CloudUpload,Cpu,Database,FileImage,History,Layers,Loader2,ScanSearch,Settings2,ShieldCheck,X,Gauge} from 'lucide-react';
 import './style.css';
-const DEFAULT_API='https://defectiq-ai-api.onrender.com';
+const DEFAULT_API='https://defectiq-ai-backend.onrender.com';
 function App(){
  const [api,setApi]=useState(import.meta.env.VITE_API_URL||DEFAULT_API),[refs,setRefs]=useState([]),[sample,setSample]=useState(null),[result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState(''),[showSettings,setShowSettings]=useState(false);
  const addRefs=e=>setRefs(old=>[...old,...Array.from(e.target.files||[])].slice(0,12));
